@@ -1,0 +1,16 @@
+[package]
+name = "pad-run"
+description = "表示の輪: ボタンを読み、状態の機械を回し、表示とランプを出す。相手は Venue として外から受け取る"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+pad-fsm.workspace = true
+pad-midi.workspace = true
+ctrlc.workspace = true
+crossterm.workspace = true
+
+[lints]
+workspace = true

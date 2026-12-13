@@ -1,0 +1,20 @@
+[package]
+name = "pad-cli"
+description = "確認用のコマンド `pad`"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "pad"
+path = "src/main.rs"
+
+[dependencies]
+pad-fsm.workspace = true
+pad-sim.workspace = true
+pad-midi.workspace = true
+pad-run.workspace = true
+
+[lints]
+workspace = true

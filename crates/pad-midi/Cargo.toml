@@ -1,0 +1,13 @@
+[package]
+name = "pad-midi"
+description = "MIDI のデバイスの層: ポートの一覧、押したことの検知、SoftStep のランプと表示"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+midir.workspace = true
+
+[lints]
+workspace = true

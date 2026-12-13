@@ -1,0 +1,10 @@
+[package]
+name = "pad-fsm"
+description = "ボタン 4 つ・持ち高 3 つの状態の機械。入出力を持たない"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true

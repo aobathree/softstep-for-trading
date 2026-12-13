@@ -1,0 +1,26 @@
+[workspace]
+resolver = "3"
+members = ["crates/pad-fsm", "crates/pad-sim", "crates/pad-midi", "crates/pad-run", "crates/pad-cli"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.90"
+license = "MIT"
+
+[workspace.dependencies]
+pad-fsm = { path = "crates/pad-fsm" }
+pad-sim = { path = "crates/pad-sim" }
+pad-midi = { path = "crates/pad-midi" }
+pad-run = { path = "crates/pad-run" }
+midir = "0.11"
+ctrlc = "3.5"
+crossterm = "0.29"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"

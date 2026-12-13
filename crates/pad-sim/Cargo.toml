@@ -1,0 +1,13 @@
+[package]
+name = "pad-sim"
+description = "注文を出さない練習用の相手。約定したことにして返す"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+pad-fsm.workspace = true
+
+[lints]
+workspace = true
